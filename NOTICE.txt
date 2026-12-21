@@ -1,0 +1,16 @@
+NFiles uses AndroidX / Jetpack Compose (Apache-2.0), Zip4j (Apache-2.0), Apache Commons Compress and its dependencies (Apache-2.0), XZ for Java (public domain), and PdfBox-Android / Apache PDFBox (Apache-2.0).
+
+The visual reference is Samsung One UI and the user's supplied screenshots. This is an independent application and is not endorsed by Samsung.
+
+tribalfs/oneui-design is an upstream integration reference, not a linked dependency in this build. Authenticated SESL8 package access was unavailable. Prior OneUIProject licence text remains with the archived legacy source attribution.
+
+https://github.com/tribalfs/oneui-design
+https://github.com/srikanth-lingala/zip4j
+https://commons.apache.org/proper/commons-compress/
+https://tukaani.org/xz/java.html
+
+https://github.com/TomRoush/PdfBox-Android
+
+NFiles 10.0
+Copyright 2026 Navas A
+The application sources in this package were recovered as Smali from the Android build. They include changes to Drive quota reporting, the storage menu and storage unit formatting.
