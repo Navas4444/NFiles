@@ -2,17 +2,18 @@
 
 A One UI-inspired file manager for Android 12 and later. NFiles brings local folders and Google Drive accounts together on a home screen you can rearrange.
 
-**[Download 10.0 Stable](https://drive.google.com/file/d/1BatO75SrVMV00pXRjcEiBCaSH-3-0yvz/view)** · [Source archive](NFiles-10.0-Source.zip) · [Apache 2.0](LICENSE)
+**[Download 10.0 Stable](https://github.com/Navas4444/NFiles/releases/download/v10.0/NFiles-10.0.apk)** · [Source archive](NFiles-10.0-Source.zip) · [Apache 2.0](LICENSE)
 
 ## Inside NFiles
 
 <p>
-  <img src="gestures.jpg" width="31%" alt="Gesture Studio with Downloads selected">
-  <img src="search.jpg" width="31%" alt="Search suggestions for files and dates">
-  <img src="settings.jpg" width="31%" alt="NFiles settings in dark mode">
+  <img src="home.webp" width="23%" alt="NFiles home with shortcuts, recent files, storage and utilities">
+  <img src="gestures.jpg" width="23%" alt="Gesture Studio with Downloads selected">
+  <img src="search.jpg" width="23%" alt="Search suggestions for files and dates">
+  <img src="settings.jpg" width="23%" alt="NFiles settings in dark mode">
 </p>
 
-These screenshots were captured on a phone before the 10.0 release.
+Screenshots captured on a Samsung Galaxy A53 during testing.
 
 - Draw a gesture to open a folder you use often.
 - Filter recent files by app and switch between list and timeline views.
